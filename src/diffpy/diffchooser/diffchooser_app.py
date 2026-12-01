@@ -3,11 +3,20 @@ import argparse
 from diffpy.diffchooser.version import __version__  # noqa
 
 
-def main():
+def main(argv=None):
+    """Run the diffpy-diffchooser command line interface.
+
+    Parameters
+    ----------
+    argv : list of str, optional
+        The command line arguments. If None, the arguments are read from
+        the terminal. Default is None.
+    """
     parser = argparse.ArgumentParser(
         prog="diffpy.diffchooser",
         description=(
-            "Screen protein diffraction images for well diffracting samples\n\n"
+            "Screen protein diffraction images for well diffracting "
+            "samples\n\n"
             "For more information, visit: "
             "https://github.com/diffpy/diffpy.diffchooser/"
         ),
@@ -20,7 +29,7 @@ def main():
         help="Show the program's version number and exit",
     )
 
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
 
     if args.version:
         print(f"diffpy.diffchooser {__version__}")

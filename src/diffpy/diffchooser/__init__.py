@@ -12,7 +12,7 @@
 # See LICENSE.rst for license information.
 #
 ##############################################################################
-"""Screen protein diffraction images for well diffracting samples"""
+"""Screen protein diffraction images for well diffracting samples."""
 
 # package version
 from diffpy.diffchooser.version import __version__  # noqa
